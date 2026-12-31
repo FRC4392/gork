@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.15"
   }
 }
